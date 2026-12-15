@@ -11,5 +11,15 @@
 <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
 <enclosure url="https://github.com/domasgru/files-app-releases/releases/download/v1.0.0-beta.1/FilesApp-1.0.0-beta.1.aar" sparkle:edSignature="R5jAw9oecDgchw2H/83a1nXcKQH8k1UmCv7UOU5enFl5QWQUmv3ZCbzBB1IRQTnTDsXLDBJblQGvPsB6pZjcCQ==" length="531248362" type="application/octet-stream"/>
 </item>
+<item>
+<title>1.0.0-beta.2</title>
+<pubDate>Tue, 15 Dec 2026 13:14:33 +0000</pubDate>
+<sparkle:version>2</sparkle:version>
+<sparkle:shortVersionString>1.0.0-beta.2</sparkle:shortVersionString>
+<sparkle:channel>beta</sparkle:channel>
+<sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+<enclosure url="https://github.com/domasgru/files-app-releases/releases/download/v1.0.0-beta.2/FilesApp-1.0.0-beta.2.aar" sparkle:edSignature="OlILuhvXt04j31Z5TM3C5/yu+r6VXjw7nSE+W3wlCeFTVQgED0Fxg0VoZmGjxYuvfS/Bqxvz19vl9UAT9gikBQ==" length="531458671" type="application/octet-stream"/>
+<sparkle:deltas><enclosure url="https://github.com/domasgru/files-app-releases/releases/download/v1.0.0-beta.2/FilesApp-1.0.0-beta.2-from-1.0.0-beta.1.delta" sparkle:deltaFrom="1" sparkle:edSignature="LYWSKKsLQrLTzTscfSapTUO04cwtSVkzdF5pKqdhY2aTGllwCz5VcsSSbd/dR0xMR8aE5cF/mCMmF7qjZAhhAw==" length="5390802" type="application/octet-stream"/></sparkle:deltas>
+</item>
 </channel>
 </rss>
