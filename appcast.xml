@@ -131,5 +131,15 @@
 <enclosure url="https://github.com/domasgru/files-app-releases/releases/download/v1.0.0-beta.13/FilesApp-1.0.0-beta.13.aar" sparkle:edSignature="tXVjK1Dc8NNyI0aXHWMk4C6pjigicLkC4m/Tjlzes8uc+yusvCmmIcIerUClL3bMqvEYVCRb8LljzTxjPF6gCg==" length="553083976" type="application/octet-stream"/>
 <sparkle:deltas><enclosure url="https://github.com/domasgru/files-app-releases/releases/download/v1.0.0-beta.13/FilesApp-1.0.0-beta.13-from-1.0.0-beta.12.delta" sparkle:deltaFrom="12" sparkle:edSignature="b/kJSYdUa4gMylCXPOxnaMnBvYe+yBOrz2q0LyCWhgm+O8QoSBeTVw8eRMEx5Z7d67IDgNbTyEOUojhYmntMAA==" length="3743262" type="application/octet-stream"/><enclosure url="https://github.com/domasgru/files-app-releases/releases/download/v1.0.0-beta.13/FilesApp-1.0.0-beta.13-from-1.0.0-beta.11.delta" sparkle:deltaFrom="11" sparkle:edSignature="0OVLdBp4ytns3i9gvWK1lJotW0hAIHlSZtklVmIh7H4f1bUHxgM5oVsaMc4/41kR6qT9VLgE4wizWgW2RBtgDg==" length="6709866" type="application/octet-stream"/><enclosure url="https://github.com/domasgru/files-app-releases/releases/download/v1.0.0-beta.13/FilesApp-1.0.0-beta.13-from-1.0.0-beta.10.delta" sparkle:deltaFrom="10" sparkle:edSignature="dgYjKTZftkXnXnmujJ/pt2OGpKtI5Mne0odLO/xvwoN1XLKJSOdvUjbevgRm4vKBAhJRH4QSbIR65+CEpbYSCg==" length="6834718" type="application/octet-stream"/></sparkle:deltas>
 </item>
+<item>
+<title>1.0.0-beta.14</title>
+<pubDate>Sat, 26 Dec 2026 10:59:32 +0000</pubDate>
+<sparkle:version>14</sparkle:version>
+<sparkle:shortVersionString>1.0.0-beta.14</sparkle:shortVersionString>
+<sparkle:channel>beta</sparkle:channel>
+<sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+<enclosure url="https://github.com/domasgru/files-app-releases/releases/download/v1.0.0-beta.14/FilesApp-1.0.0-beta.14.aar" sparkle:edSignature="ohBRh7QKq6vH//rIXnhm8fXSFU6ngbmY9kOmpG6hGgMOaEr4ECfrgB4vmOtVL4xRn9QI0nkuW9Vida4Fe5+jCw==" length="553183304" type="application/octet-stream"/>
+<sparkle:deltas><enclosure url="https://github.com/domasgru/files-app-releases/releases/download/v1.0.0-beta.14/FilesApp-1.0.0-beta.14-from-1.0.0-beta.13.delta" sparkle:deltaFrom="13" sparkle:edSignature="afP8QuCP9bpSNTaeBYkHIWZmqfd4HFxDOWRTS5SWX78LJ7zemZ2YEhBk1EH8+JoBUm4EcF65lLlUE9inuzpwCg==" length="6551374" type="application/octet-stream"/><enclosure url="https://github.com/domasgru/files-app-releases/releases/download/v1.0.0-beta.14/FilesApp-1.0.0-beta.14-from-1.0.0-beta.12.delta" sparkle:deltaFrom="12" sparkle:edSignature="/TOrmAVQCt9D5bgiWTMxy0vuPszCJjzOCh6zVCJ8Qjem2JWSGXuAMGkGdsGM8i5nb3S3LGLI0Sg1eT4TbKbGAw==" length="6994426" type="application/octet-stream"/><enclosure url="https://github.com/domasgru/files-app-releases/releases/download/v1.0.0-beta.14/FilesApp-1.0.0-beta.14-from-1.0.0-beta.11.delta" sparkle:deltaFrom="11" sparkle:edSignature="wfXU/USTtGHEL5zKoyWXkedvV7sEHdaS6ivZ1zcEN101LHSLw1HwqSsRpw00XFVqMetNEzye6V6N3HDr0UyXAw==" length="7531910" type="application/octet-stream"/></sparkle:deltas>
+</item>
 </channel>
 </rss>
